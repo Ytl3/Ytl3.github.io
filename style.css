@@ -1,0 +1,21 @@
+/* Fond de toute la page */
+body {
+  background-color: #f4f7fb;
+}
+
+/* Nom de l'entreprise dans la barre */
+.navbar-brand {
+  font-weight: bold;
+}
+
+/* Titres principaux */
+h1 {
+  color: #0b3d91;
+  margin-bottom: 20px;
+}
+
+/* Formulaire : pas trop large, centré */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
